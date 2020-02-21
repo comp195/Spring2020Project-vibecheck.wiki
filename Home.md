@@ -1,1 +1,1 @@
-Welcome to the Spring2020Project-vibecheck wiki!
+# [Snapshot 1](https://github.com/comp195/Spring2020Project-vibecheck/wiki/Snapshot-1)
