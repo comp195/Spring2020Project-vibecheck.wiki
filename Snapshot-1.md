@@ -8,4 +8,6 @@
 
 # Gantt Chart
 
-https://vibecheck.atlassian.net/jira/software/projects/VIBE/boards/1/roadmap?shared=&atlOrigin=eyJpIjoiZjhjYmUxMDMxNGEzNGIwZTk2ZWFmYTE5NDRhMGQ0YzciLCJwIjoiaiJ9
+![Gantt Chart](https://i.imgur.com/1zBCIe9.png)
+
+[Jira Roadmap](https://vibecheck.atlassian.net/jira/software/projects/VIBE/boards/1/roadmap?shared=&atlOrigin=eyJpIjoiZjhjYmUxMDMxNGEzNGIwZTk2ZWFmYTE5NDRhMGQ0YzciLCJwIjoiaiJ9)
