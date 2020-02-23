@@ -3,6 +3,14 @@
 # Behind Schedule
 
 # To Do
+* UI
+  - Profile
+  - Landing/Main
+  - Profile Home
+* Coding
+  - Profile
+  - Landing/Main
+  - Profile Home
 
 # Challenges / Concerns / Roadblocks 
 
