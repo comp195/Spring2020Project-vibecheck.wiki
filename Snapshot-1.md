@@ -1,5 +1,6 @@
 # Completed
 - System Design Document
+- Set Up Django Starter Project
 # Behind Schedule
 - Setting Up Local Django Development Environment with Database
 # To Do
