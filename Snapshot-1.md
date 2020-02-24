@@ -1,7 +1,7 @@
 # Completed
-
+- System Design Document
 # Behind Schedule
-
+- Setting Up Local Django Development Environment with Database
 # To Do
 * UI
   - Profile
@@ -13,6 +13,8 @@
   - Profile Home
 
 # Challenges / Concerns / Roadblocks 
+- Challenges
+    - Solidifying our design and beginning on actual coding
 
 # Gantt Chart
 
