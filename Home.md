@@ -1,1 +1,2 @@
 # [Snapshot 1](https://github.com/comp195/Spring2020Project-vibecheck/wiki/Snapshot-1)
+# [Snapshot 2](https://github.com/comp195/Spring2020Project-vibecheck/wiki/Snapshot-2)
