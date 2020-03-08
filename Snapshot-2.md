@@ -7,7 +7,14 @@
 # Behind Schedule
 
 # To Do
-
+* UI
+  - Account Creation
+  - Login Screen
+* Coding
+  - Login Screen
+  - Audio Player
+  - Account Creation
+  - Profile Customization
 
 # Challenges / Concerns / Roadblocks 
 
