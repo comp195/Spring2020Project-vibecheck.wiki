@@ -17,7 +17,7 @@
   - Profile Customization
 
 # Challenges / Concerns / Roadblocks 
-
+Learning React
 
 # Gantt Chart
 
