@@ -18,6 +18,7 @@
 
 # Challenges / Concerns / Roadblocks 
 Learning React
+Setting up a hot reload development environment that connects Django and React 
 
 # Gantt Chart
 
