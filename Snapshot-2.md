@@ -19,7 +19,8 @@
 
 # Challenges / Concerns / Roadblocks 
 Learning React  
-Setting up a hot reload development environment that connects Django and React 
+Setting up a hot reload development environment that connects Django and React  
+Handling user uploaded multi-media content
 
 # Gantt Chart
 
