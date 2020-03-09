@@ -15,6 +15,7 @@
   - Audio Player
   - Account Creation
   - Profile Customization
+* PURCC Abstract Draft
 
 # Challenges / Concerns / Roadblocks 
 Learning React  
