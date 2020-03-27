@@ -23,7 +23,7 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
         'NAME': 'vibecheck',
-        'USER': 'postgres',
+        'USER': 'vibecheck',
         'PASSWORD': 'password',
         'HOST': 'localhost',
         'PORT': '',
@@ -33,7 +33,13 @@ DATABASES = {
 
 Open `psql` (located in your start menu or in the PostgreSQL installation directory) and login  
 After authenticating, create the database using  
-`CREATE DATABASE vibecheck;`
+`CREATE DATABASE vibecheck;`  
+
+Create a new user named ``vibecheck``  
+`CREATE USER vibecheck WITH PASSWORD 'password';`
+
+Grant permissions  
+`GRANT ALL PRIVILEGES ON DATABASE vibecheck TO vibecheck;`  
 
 Exit `psql` and navigate to the directory containing ``manage.py`` and run    
 `python manage.py migrate`
