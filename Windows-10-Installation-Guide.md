@@ -50,7 +50,7 @@ Change to the directory containing ``package.json`` and run
 Run webpack with  
 `npm run dev`
 
-Change to the directory containing ``manage.py`` and run  
+Open up a new terminal and change to the directory containing ``manage.py`` and run  
 `python manage.py runserver`
 
 Visit http://127.0.0.1:8000/ to verify that the server is running
