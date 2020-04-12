@@ -9,10 +9,10 @@
 
 # Behind Schedule
 * Coding
+  - Public Profile
   - Multi-media posts
 # To Do
 * Coding
-  - Profile Pages
   - Profile Customization
   - Account Management
   - Friends
