@@ -17,6 +17,8 @@
   - Account Management
   - Friends
   - Profile Audio Player
+* Poster
+* Presentation
 
 # Challenges / Concerns / Roadblocks 
 Need to start thinking about which features we are going to limit or remove since we are running out of time.
